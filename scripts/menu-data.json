@@ -1,0 +1,374 @@
+{
+  "_comment": "Fonte única do cardápio (preços em centavos). Gerado a partir do PDF + lista do cliente. O seed SQL é gerado daqui por scripts/generate-seed.mjs. Campo 'image' só existe onde a foto do PDF corresponde sem ambiguidade ao produto.",
+  "categories": [
+    {
+      "slug": "paes",
+      "name": "Pães",
+      "products": [
+        {
+          "name": "Com margarina",
+          "cents": 300
+        },
+        {
+          "name": "Com queijo",
+          "cents": 700
+        },
+        {
+          "name": "Com presunto",
+          "cents": 600
+        },
+        {
+          "name": "Misto",
+          "cents": 900,
+          "image": "/cardapio/img/paes-misto.jpg"
+        },
+        {
+          "name": "Com ovo",
+          "cents": 600,
+          "image": "/cardapio/img/paes-com-ovo.jpg"
+        },
+        {
+          "name": "Misto com ovo",
+          "cents": 1200
+        },
+        {
+          "name": "Com calabresa",
+          "cents": 900
+        },
+        {
+          "name": "Com queijo e calabresa",
+          "cents": 1200
+        },
+        {
+          "name": "Com ovo e calabresa",
+          "cents": 1100
+        },
+        {
+          "name": "Misto com calabresa",
+          "cents": 1400
+        },
+        {
+          "name": "Calabresa com vinagrete",
+          "cents": 1300
+        },
+        {
+          "name": "Completão",
+          "cents": 1600,
+          "description": "Queijo, presunto, ovo, carne de hambúrguer e cebola.",
+          "image": "/cardapio/img/paes-completao.jpg"
+        },
+        {
+          "name": "Completão com calabresa",
+          "cents": 2100,
+          "description": "Calabresa, queijo, presunto, ovo, carne de hambúrguer e cebola."
+        }
+      ],
+      "addons": [
+        {
+          "name": "Manteiga",
+          "cents": 100
+        },
+        {
+          "name": "Queijo",
+          "cents": 400
+        },
+        {
+          "name": "Presunto",
+          "cents": 300
+        },
+        {
+          "name": "Ovo",
+          "cents": 300
+        },
+        {
+          "name": "Calabresa",
+          "cents": 500
+        }
+      ]
+    },
+    {
+      "slug": "tapiocas-salgadas",
+      "name": "Tapiocas salgadas",
+      "products": [
+        {
+          "name": "Com margarina",
+          "cents": 500
+        },
+        {
+          "name": "Com queijo",
+          "cents": 900
+        },
+        {
+          "name": "Com presunto",
+          "cents": 800
+        },
+        {
+          "name": "Mixta",
+          "cents": 1200,
+          "image": "/cardapio/img/tapioca-salgada-mixta.jpg"
+        },
+        {
+          "name": "Com ovo",
+          "cents": 800,
+          "image": "/cardapio/img/tapioca-salgada-com-ovo.jpg"
+        },
+        {
+          "name": "Mixta com ovo",
+          "cents": 1600
+        },
+        {
+          "name": "Com calabresa",
+          "cents": 1000
+        },
+        {
+          "name": "Com queijo e calabresa",
+          "cents": 1400
+        },
+        {
+          "name": "Com ovo e calabresa",
+          "cents": 1300
+        },
+        {
+          "name": "Mixta com calabresa",
+          "cents": 1700
+        },
+        {
+          "name": "Calabresa com vinagrete",
+          "cents": 1400
+        },
+        {
+          "name": "Queijo e coco",
+          "cents": 1300
+        },
+        {
+          "name": "Completona",
+          "cents": 2000,
+          "description": "Queijo, presunto, ovo, carne de hambúrguer e cebola."
+        }
+      ],
+      "addons": [
+        {
+          "name": "Manteiga",
+          "cents": 100
+        },
+        {
+          "name": "Queijo",
+          "cents": 400
+        },
+        {
+          "name": "Presunto",
+          "cents": 300
+        },
+        {
+          "name": "Ovo",
+          "cents": 300
+        },
+        {
+          "name": "Calabresa",
+          "cents": 500
+        }
+      ]
+    },
+    {
+      "slug": "tapiocas-doces",
+      "name": "Tapiocas doces",
+      "products": [
+        {
+          "name": "Molhada com coco ralado",
+          "cents": 1000
+        },
+        {
+          "name": "Molhada + leite condensado",
+          "cents": 1300
+        },
+        {
+          "name": "Molhada",
+          "cents": 800
+        },
+        {
+          "name": "Com leite condensado",
+          "cents": 900
+        },
+        {
+          "name": "Com leite condensado e granola",
+          "cents": 1300
+        },
+        {
+          "name": "Com leite condensado e morango",
+          "cents": 1400
+        },
+        {
+          "name": "Com Nutella",
+          "cents": 1200
+        },
+        {
+          "name": "Com Nutella e granola",
+          "cents": 1500
+        },
+        {
+          "name": "Com Nutella e morango",
+          "cents": 1600,
+          "image": "/cardapio/img/tapioca-doce-nutella-morango.jpg"
+        },
+        {
+          "name": "Com Nutella, granola e morango",
+          "cents": 2000
+        },
+        {
+          "name": "Com leite condensado, granola e morango",
+          "cents": 1800
+        }
+      ],
+      "addons": [
+        {
+          "name": "Leite de coco",
+          "cents": 300
+        },
+        {
+          "name": "Coco ralado",
+          "cents": 300
+        },
+        {
+          "name": "Leite condensado",
+          "cents": 300
+        },
+        {
+          "name": "Nutella",
+          "cents": 600
+        }
+      ]
+    },
+    {
+      "slug": "cuscuz",
+      "name": "Cuscuz",
+      "products": [
+        {
+          "name": "Com leite de coco",
+          "cents": 900
+        },
+        {
+          "name": "Com ovo",
+          "cents": 800,
+          "image": "/cardapio/img/cuscuz-com-ovo.jpg"
+        },
+        {
+          "name": "Com queijo",
+          "cents": 800
+        },
+        {
+          "name": "Com ovo e queijo",
+          "cents": 1200
+        },
+        {
+          "name": "Com calabresa",
+          "cents": 1100
+        },
+        {
+          "name": "Com ovo e calabresa",
+          "cents": 1400
+        },
+        {
+          "name": "Com queijo e calabresa",
+          "cents": 1400
+        },
+        {
+          "name": "Com ovo, queijo e calabresa",
+          "cents": 1700
+        },
+        {
+          "name": "Com calabresa e vinagrete",
+          "cents": 1600
+        },
+        {
+          "name": "Completão",
+          "cents": 1900,
+          "description": "Queijo, presunto, ovo, carne de hambúrguer e cebola."
+        },
+        {
+          "name": "Completão com calabresa",
+          "cents": 2200,
+          "description": "Calabresa, queijo, presunto, ovo, carne de hambúrguer e cebola."
+        }
+      ],
+      "addons": [
+        {
+          "name": "Manteiga",
+          "cents": 100
+        },
+        {
+          "name": "Queijo",
+          "cents": 400
+        },
+        {
+          "name": "Presunto",
+          "cents": 300
+        },
+        {
+          "name": "Ovo",
+          "cents": 300
+        },
+        {
+          "name": "Calabresa",
+          "cents": 500
+        },
+        {
+          "name": "Coco",
+          "cents": 400
+        }
+      ]
+    },
+    {
+      "slug": "bebidas",
+      "name": "Bebidas",
+      "products": [
+        {
+          "name": "Café tradicional",
+          "cents": 400
+        },
+        {
+          "name": "Café com leite",
+          "cents": 400,
+          "image": "/cardapio/img/bebida-cafe-com-leite.jpg"
+        },
+        {
+          "name": "Cappuccino",
+          "cents": 800
+        },
+        {
+          "name": "Chocotino",
+          "cents": 1200,
+          "image": "/cardapio/img/bebida-chocotino.jpg"
+        },
+        {
+          "name": "Nescau",
+          "cents": 600
+        },
+        {
+          "name": "Suco natural",
+          "cents": 800
+        },
+        {
+          "name": "Vitamina 230 ml",
+          "cents": 800
+        },
+        {
+          "name": "Vitamina 330 ml",
+          "cents": 1000
+        },
+        {
+          "name": "Água 500 ml",
+          "cents": 300
+        },
+        {
+          "name": "Água 1,5 L",
+          "cents": 600
+        },
+        {
+          "name": "Refrigerantes",
+          "cents": 600
+        }
+      ],
+      "addons": []
+    }
+  ]
+}
